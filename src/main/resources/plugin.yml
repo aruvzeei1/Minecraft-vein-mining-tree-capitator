@@ -1,0 +1,5 @@
+name: VeinTreePlugin by Arvzeei
+version: 1.0
+main: com.arvzeei.veintree.VeinTreePlugin
+api-version: '1.21'
+description: Vein mining and Tree capitator plugin 1.0
